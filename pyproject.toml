@@ -1,0 +1,14 @@
+[project]
+name = "salesforce-aes-secrets"
+version = "0.1.0"
+description = "An example for generating AES data that is decryptable by Salesforce Marketing Cloud"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=45.0.5",
+    "pytest>=8.4.1",
+    "ruff>=0.12.7",
+]
+
+[tool.ruff]
+line-length = 88
